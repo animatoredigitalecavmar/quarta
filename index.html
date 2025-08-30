@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meraviglie di Milano</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("service-worker.js");
+      });
+    }
+  </script>
+</head>
+<body>
+  <h1>Guida alle Meraviglie di Milano</h1>
+  <nav>
+    <a href="#duomo">Duomo</a> |
+    <a href="#cenacolo">Cenacolo</a> |
+    <a href="#santambrogio">Sant'Ambrogio</a>
+  </nav>
+
+  <section id="duomo">
+    <h2>Duomo di Milano</h2>
+    <img src="img/duomo.jpg" alt="Duomo di Milano" width="300">
+    <p><strong>Storia:</strong> Iniziato nel 1386, completato nel XIX secolo. È uno dei simboli più riconoscibili di Milano.</p>
+    <p><strong>Restauri:</strong> Continuativi per contrastare gli effetti dell'inquinamento sulle statue e le guglie.</p>
+    <p><strong>Costi:</strong> Storicamente sostenuti dalla Veneranda Fabbrica del Duomo, oggi anche grazie a biglietti e sponsor.</p>
+    <p><strong>Stile:</strong> Gotico fiammeggiante, unico in Italia per dimensioni e ricchezza di dettagli.</p>
+    <p><strong>Valore turistico:</strong> Milioni di visitatori l’anno, principale attrazione della città.</p>
+  </section>
+
+  <section id="cenacolo">
+    <h2>Cenacolo Vinciano</h2>
+    <img src="img/cenacolo.jpg" alt="Cenacolo Vinciano" width="300">
+    <p><strong>Storia:</strong> Affresco di Leonardo da Vinci (1495-1498) situato nel refettorio di Santa Maria delle Grazie.</p>
+    <p><strong>Restauri:</strong> Numerosi e complessi, l’ultimo completato nel 1999 dopo decenni di lavori.</p>
+    <p><strong>Costi:</strong> Elevati, sostenuti da enti pubblici e privati per mantenere le condizioni climatiche ottimali.</p>
+    <p><strong>Stile:</strong> Rinascimentale, innovativo per uso di prospettiva e drammaticità nella composizione.</p>
+    <p><strong>Valore turistico:</strong> Patrimonio UNESCO, accesso a posti limitati, enorme richiamo internazionale.</p>
+  </section>
+
+  <section id="santambrogio">
+    <h2>Basilica di Sant'Ambrogio</h2>
+    <img src="img/santambrogio.jpg" alt="Basilica di Sant'Ambrogio" width="300">
+    <p><strong>Storia:</strong> Fondata da Sant’Ambrogio nel IV secolo, ricostruita nell’XI secolo in forme romaniche.</p>
+    <p><strong>Restauri:</strong> Vari interventi, specialmente dopo i bombardamenti della II guerra mondiale.</p>
+    <p><strong>Costi:</strong> Coperti da diocesi, donazioni e fondi pubblici.</p>
+    <p><strong>Stile:</strong> Romanico lombardo, austero e solenne, modello per molte chiese dell’Italia settentrionale.</p>
+    <p><strong>Valore turistico:</strong> Importante meta religiosa e culturale, parte integrante della storia di Milano.</p>
+  </section>
+</body>
+</html>
